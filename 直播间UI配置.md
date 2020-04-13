@@ -37,6 +37,8 @@ NSString * const GSFastCustomPlayLoadingImagePaths = @"GSFastCustomPlayLoadingIm
 
 数组存储 `NSNumber`或者`NSString`类型对象
 
+如果需要使用打赏支付功能，需要导入[GSRewardKit](https://github.com/net263/GSRewardKit)
+
 # 聊天、文档、问答模块设置
 
 ```c
